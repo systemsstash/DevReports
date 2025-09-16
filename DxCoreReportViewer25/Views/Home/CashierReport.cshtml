@@ -1,0 +1,31 @@
+﻿@using DxCoreReportViewer25.reps
+
+@{
+    ViewData["Title"] = "Document Viewer";
+    List<Booking> bookingList = new List<Booking>();
+    List<Position> posList1 = new List<Position>();
+    posList1.Add(new Position() { TaxValue = 1, TaxId = 1, PaymentTypeName = "cheque", Price = 250 });
+    posList1.Add(new Position() { TaxValue = 3, TaxId = 3, PaymentTypeName = "Online", Price = 300 });
+    List<Position> posList2 = new List<Position>();
+    posList2.Add(new Position() { TaxValue = 1, TaxId = 1, PaymentTypeName = "cheque", Price = 150 });
+    posList2.Add(new Position() { TaxValue = 3, TaxId = 3, PaymentTypeName = "Online", Price = 450 });
+    bookingList.Add(new Booking() { Id = 1, AttendentId = 1, BookingType = "Cancel", Position = posList1 });
+    bookingList.Add(new Booking() { Id = 2, AttendentId = 2, BookingType = "New", Position = posList2 });
+    List<Position> posList = bookingList.SelectMany(a => a.Position).ToList();
+    var cancelList = bookingList.Where(a => a.BookingType.ToLower() == "cancel").ToList();
+    var totalSum = cancelList.SelectMany(a => a.Position).Sum(a => a.Price);
+    var totalCount = cancelList.Count();
+
+    //Creating Object For Report
+    CashierReport dr = new CashierReport();
+    dr.dsBookings = bookingList;
+    //Data Source for Report for Tax Value
+    dr.DataSource = bookingList.Select(x => new { Id = x.AttendentId }).Distinct().ToList();
+
+
+}
+
+<link rel="stylesheet" href="~/css/viewer.part.bundle.css" />
+<script src="~/js/viewer.part.bundle.js"></script>
+
+@Html.DevExpress().WebDocumentViewer("DocumentViewer").Height("1000px").Bind(dr)

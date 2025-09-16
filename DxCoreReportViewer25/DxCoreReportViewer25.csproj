@@ -1,0 +1,59 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Reports\ItemSales_Sub.cs" />
+    <Compile Remove="Reports\ItemSales_Sub.Designer.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="Reports\ItemSales_Sub.vsrepx" />
+    <None Remove="Reports\UserGroupKeyCardReport.vsrepx" />
+    <None Remove="Reports\UserGroupReport.vsrepx" />
+    <None Remove="Reports\VendingMachines_Main.vsrepx" />
+    <None Remove="Reports\VendingMachineWithdrawls_Sub.vsrepx" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="BuildBundlerMinifier" Version="3.2.449" />
+    <PackageReference Include="DevExpress.AspNetCore.Reporting" Version="25.1.5" />
+    <PackageReference Include="Microsoft.Web.LibraryManager.Build" Version="3.0.71" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="Reports\UserGroupKeyCardReport.cs">
+      <DependentUpon>UserGroupKeyCardReport.vsrepx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\UserGroupKeyCardReport.Designer.cs">
+      <DependentUpon>UserGroupKeyCardReport.vsrepx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\UserGroupReport.cs">
+      <DependentUpon>UserGroupReport.vsrepx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\UserGroupReport.Designer.cs">
+      <DependentUpon>UserGroupReport.vsrepx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\VendingMachines_Main.cs">
+      <DependentUpon>VendingMachines_Main.vsrepx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\VendingMachines_Main.Designer.cs">
+      <DependentUpon>VendingMachines_Main.vsrepx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\VendingMachineWithdrawls_Sub.cs">
+      <DependentUpon>VendingMachineWithdrawls_Sub.vsrepx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\VendingMachineWithdrawls_Sub.Designer.cs">
+      <DependentUpon>VendingMachineWithdrawls_Sub.vsrepx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Reports\" />
+  </ItemGroup>
+
+</Project>

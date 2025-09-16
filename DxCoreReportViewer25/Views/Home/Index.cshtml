@@ -1,0 +1,54 @@
+﻿@using DxCoreReportViewer25.reps
+
+@* @{
+    ViewData["Title"] = "Document Viewer";
+    List<Booking> bookingList = new List<Booking>();
+    List<Position> posList1 = new List<Position>();
+    List<CheckOut> checkOutList = new List<CheckOut>();
+    posList1.Add(new Position() { TaxValue = 1, TaxId = 1, CategoryId = 101, CategoryName = "Category name 1", ArticleID = 101, ArticleName = "Article name 1", PaymentTypeName = "cheque", Price = 10, PricePerUnit = 10, QuantityFactor = 5.5m });
+    posList1.Add(new Position() { TaxValue = 1, TaxId = 1, CategoryId = 101, CategoryName = "Category name 1", ArticleID = 101, ArticleName = "Article name 1", PaymentTypeName = "cheque", Price = 10, PricePerUnit = 10, QuantityFactor = 10 });
+    posList1.Add(new Position() { TaxValue = 3, TaxId = 3, CategoryId = 101, CategoryName = "Category name 1", ArticleID = 109, ArticleName = "Article name ", PaymentTypeName = "Online", Price = 5, PricePerUnit = 20 });
+    posList1.Add(new Position() { TaxValue = 3, TaxId = 3, CategoryId = 101, CategoryName = "Category name 1", ArticleID = 109, ArticleName = "Article name ", PaymentTypeName = "Online", Price = 5, PricePerUnit = 20 });
+    List<Position> posList2 = new List<Position>();
+    posList2.Add(new Position() { TaxValue = 1, TaxId = 1, CategoryId = 103, CategoryName = "Category name 3", ArticleID = 101, ArticleName = "Article name 1", PaymentTypeName = "cheque", Price = 25, PricePerUnit = 30, QuantityFactor = 30 });
+    posList2.Add(new Position() { TaxValue = 3, TaxId = 3, CategoryId = 103, CategoryName = "Category name 3", ArticleID = 103, ArticleName = "Article name 3", PaymentTypeName = "Online", Price = 25, PricePerUnit = 40, QuantityFactor = 40 });
+
+    List<Position> posList3 = new List<Position>();
+    posList3.Add(new Position() { TaxValue = 1, TaxId = 1, CategoryId = 103, CategoryName = "Category name 4", ArticleID = 101, ArticleName = "Article name 1", PaymentTypeName = "cheque", Price = 5, PricePerUnit = 30, QuantityFactor = 30 });
+    posList3.Add(new Position() { TaxValue = 3, TaxId = 3, CategoryId = 103, CategoryName = "Category name 4", ArticleID = 103, ArticleName = "Article name 3", PaymentTypeName = "Online", Price = 5, PricePerUnit = 40, QuantityFactor = 40 });
+
+    bookingList.Add(new Booking() { Id = 1, AttendentId = 1, DeviceId = 1, ReceiptId = 1, BookingType = "Cancel", KeyCardNumber = "1234", KeyCardBalance = 30, Date = DateTime.Now, Position = posList1 });
+    bookingList.Add(new Booking() { Id = 2, AttendentId = 2, DeviceId = 2, ReceiptId = 101, BookingType = "New", KeyCardNumber = "1234", KeyCardBalance = 90, Date = DateTime.Now.AddDays(2), Position = posList2 });
+    bookingList.Add(new Booking() { Id = 3, AttendentId = 1, DeviceId = 3, ReceiptId = 102, BookingType = "Cancel", KeyCardNumber = "1234", KeyCardBalance = 100, Date = DateTime.Now.AddDays(3), Position = posList3 });
+    //bookingList.Add(new Booking() { Id = 4, AttendentId = 2, DeviceId = 4, ReceiptId = 110, BookingType = "New", KeyCardNumber = "11", KeyCardBalance = 1050, Date = DateTime.Now.AddDays(2), Position = posList2 });
+
+
+    List<Position> posList = bookingList.SelectMany(a => a.Position).ToList();
+
+    ///Creating Object For Report
+    KeyCard_Main dr = new KeyCard_Main();
+    dr.Parameters["FromDate"].Value = DateTime.Now;
+    dr.Parameters["ToDate"].Value = DateTime.Now.AddDays(2);
+    dr.dsBookings = bookingList;
+
+    List<string> keyNumbers = bookingList.Select(a => a.KeyCardNumber).Distinct().ToList();
+    //foreach (var r in bookingList)
+    //{
+    //    if (!keyNumbers.Contains(r.KeyCardNumber))
+    //    {
+    //        keyNumbers.Add(r.KeyCardNumber);
+    //    }
+    //}
+    List<Booking> bList = new List<Booking>();
+    foreach (var r in keyNumbers)
+        bList.Add(new Booking() { KeyCardNumber = r });
+
+
+    //Data Source for Report for checkout
+    dr.DataSource = bList; //bookingList.Select(x => new Booking() { KeyCardNumber = x.KeyCardNumber }).Distinct().ToList();
+
+}
+
+<link rel="stylesheet" href="~/css/viewer.part.bundle.css" />
+<script src="~/js/viewer.part.bundle.js"></script>
+ @Html.DevExpress().WebDocumentViewer("DocumentViewer").Height("1000px").Bind(dr) *@

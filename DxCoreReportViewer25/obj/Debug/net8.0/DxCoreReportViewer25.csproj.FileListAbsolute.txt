@@ -1,0 +1,304 @@
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DxCoreReportViewer25.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\appsettings.json
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\bundleconfig.json
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\libman.json
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\package-lock.json
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\package.json
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DxCoreReportViewer25.staticwebassets.runtime.json
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DxCoreReportViewer25.staticwebassets.endpoints.json
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DxCoreReportViewer25.exe
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DxCoreReportViewer25.deps.json
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DxCoreReportViewer25.runtimeconfig.json
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DxCoreReportViewer25.pdb
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.AspNetCore.Common.v25.1.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.AspNetCore.Core.v25.1.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.AspNetCore.Reporting.v25.1.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.XtraCharts.v25.1.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.Charts.v25.1.Core.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.CodeParser.v25.1.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.Data.v25.1.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.DataAccess.v25.1.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.DataVisualization.v25.1.Core.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.Drawing.v25.1.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.XtraGauges.v25.1.Core.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.Office.v25.1.Core.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.Pdf.v25.1.Core.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.Pdf.v25.1.Drawing.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.PivotGrid.v25.1.Core.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.Printing.v25.1.Core.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.XtraReports.v25.1.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.RichEdit.v25.1.Core.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.RichEdit.v25.1.Export.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.Sparkline.v25.1.Core.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.XtraReports.v25.1.Web.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.Web.Reporting.v25.1.Common.Services.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.Web.Resources.v25.1.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.Xpo.v25.1.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\Microsoft.Extensions.ObjectPool.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\System.Data.OleDb.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\System.Diagnostics.PerformanceCounter.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\System.Security.Cryptography.Xml.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\System.ServiceModel.Http.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\System.ServiceModel.NetFramingBase.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\System.ServiceModel.NetTcp.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\System.ServiceModel.Duplex.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\System.ServiceModel.Primitives.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\System.ServiceModel.Security.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\System.ServiceModel.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\cs\System.ServiceModel.Http.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\de\System.ServiceModel.Http.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\es\System.ServiceModel.Http.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\fr\System.ServiceModel.Http.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\it\System.ServiceModel.Http.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\ja\System.ServiceModel.Http.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\ko\System.ServiceModel.Http.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\pl\System.ServiceModel.Http.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\pt-BR\System.ServiceModel.Http.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\ru\System.ServiceModel.Http.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\tr\System.ServiceModel.Http.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\zh-Hans\System.ServiceModel.Http.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\zh-Hant\System.ServiceModel.Http.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\cs\System.ServiceModel.NetFramingBase.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\de\System.ServiceModel.NetFramingBase.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\es\System.ServiceModel.NetFramingBase.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\fr\System.ServiceModel.NetFramingBase.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\it\System.ServiceModel.NetFramingBase.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\ja\System.ServiceModel.NetFramingBase.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\ko\System.ServiceModel.NetFramingBase.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\pl\System.ServiceModel.NetFramingBase.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\pt-BR\System.ServiceModel.NetFramingBase.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\ru\System.ServiceModel.NetFramingBase.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\tr\System.ServiceModel.NetFramingBase.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\zh-Hans\System.ServiceModel.NetFramingBase.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\zh-Hant\System.ServiceModel.NetFramingBase.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\cs\System.ServiceModel.NetTcp.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\de\System.ServiceModel.NetTcp.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\es\System.ServiceModel.NetTcp.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\fr\System.ServiceModel.NetTcp.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\it\System.ServiceModel.NetTcp.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\ja\System.ServiceModel.NetTcp.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\ko\System.ServiceModel.NetTcp.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\pl\System.ServiceModel.NetTcp.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\pt-BR\System.ServiceModel.NetTcp.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\ru\System.ServiceModel.NetTcp.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\tr\System.ServiceModel.NetTcp.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\zh-Hans\System.ServiceModel.NetTcp.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\zh-Hant\System.ServiceModel.NetTcp.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\cs\System.ServiceModel.Primitives.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\de\System.ServiceModel.Primitives.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\es\System.ServiceModel.Primitives.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\fr\System.ServiceModel.Primitives.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\it\System.ServiceModel.Primitives.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\ja\System.ServiceModel.Primitives.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\ko\System.ServiceModel.Primitives.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\pl\System.ServiceModel.Primitives.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\pt-BR\System.ServiceModel.Primitives.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\ru\System.ServiceModel.Primitives.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\tr\System.ServiceModel.Primitives.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\zh-Hans\System.ServiceModel.Primitives.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\zh-Hant\System.ServiceModel.Primitives.resources.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Data.OleDb.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.PerformanceCounter.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreReportViewer25.csproj.AssemblyReference.cache
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreReportViewer25.csproj.GenerateResource.cache
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreReportViewer25.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreReportViewer25.AssemblyInfoInputs.cache
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreReportViewer25.AssemblyInfo.cs
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreReportViewer25.csproj.CoreCompileInputs.cache
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreReportViewer25.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreReportViewer25.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreReportViewer25.RazorAssemblyInfo.cache
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreReportViewer25.RazorAssemblyInfo.cs
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\scopedcss\bundle\DxCoreReportViewer25.styles.css
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\scopedcss\projectbundle\DxCoreReportViewer25.bundle.scp.css
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\staticwebassets\msbuild.DxCoreReportViewer25.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\staticwebassets\msbuild.DxCoreReportViewer25.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\staticwebassets\msbuild.build.DxCoreReportViewer25.props
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.DxCoreReportViewer25.props
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.DxCoreReportViewer25.props
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreRe.07BCC958.Up2Date
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreReportViewer25.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\refint\DxCoreReportViewer25.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreReportViewer25.pdb
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreReportViewer25.genruntimeconfig.cache
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\ref\DxCoreReportViewer25.dll
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreReportViewer25.reps.UserKeyCardReport.resources
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreReportViewer25.reps.UserGroupReport.resources
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreReportViewer25.reps.VendingMachineWithdrawls_Sub.resources
+C:\Users\hp\source\repos\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreReportViewer25.reps.VendingMachine_Main.resources
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreReportViewer25.csproj.AssemblyReference.cache
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreReportViewer25.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\refint\DxCoreReportViewer25.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreReportViewer25.pdb
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\appsettings.Development.json
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\appsettings.json
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\bundleconfig.json
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\libman.json
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\package-lock.json
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\package.json
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DxCoreReportViewer25.staticwebassets.runtime.json
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DxCoreReportViewer25.staticwebassets.endpoints.json
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DxCoreReportViewer25.exe
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DxCoreReportViewer25.deps.json
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DxCoreReportViewer25.runtimeconfig.json
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DxCoreReportViewer25.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DxCoreReportViewer25.pdb
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.AspNetCore.Common.v25.1.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.AspNetCore.Core.v25.1.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.AspNetCore.Reporting.v25.1.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.XtraCharts.v25.1.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.Charts.v25.1.Core.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.CodeParser.v25.1.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.Data.v25.1.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.DataAccess.v25.1.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.DataVisualization.v25.1.Core.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.Drawing.v25.1.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.XtraGauges.v25.1.Core.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.Office.v25.1.Core.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.Pdf.v25.1.Core.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.Pdf.v25.1.Drawing.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.PivotGrid.v25.1.Core.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.Printing.v25.1.Core.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.XtraReports.v25.1.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.RichEdit.v25.1.Core.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.RichEdit.v25.1.Export.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.Sparkline.v25.1.Core.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.XtraReports.v25.1.Web.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.Web.Reporting.v25.1.Common.Services.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.Web.Resources.v25.1.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\DevExpress.Xpo.v25.1.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\Microsoft.Extensions.ObjectPool.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\System.CodeDom.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\System.Data.OleDb.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\System.Diagnostics.PerformanceCounter.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\System.Security.Cryptography.Xml.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\System.ServiceModel.Http.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\System.ServiceModel.NetFramingBase.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\System.ServiceModel.NetTcp.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\System.ServiceModel.Duplex.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\System.ServiceModel.Primitives.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\System.ServiceModel.Security.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\System.ServiceModel.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\cs\System.ServiceModel.Http.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\de\System.ServiceModel.Http.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\es\System.ServiceModel.Http.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\fr\System.ServiceModel.Http.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\it\System.ServiceModel.Http.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\ja\System.ServiceModel.Http.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\ko\System.ServiceModel.Http.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\pl\System.ServiceModel.Http.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\pt-BR\System.ServiceModel.Http.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\ru\System.ServiceModel.Http.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\tr\System.ServiceModel.Http.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\zh-Hans\System.ServiceModel.Http.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\zh-Hant\System.ServiceModel.Http.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\cs\System.ServiceModel.NetFramingBase.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\de\System.ServiceModel.NetFramingBase.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\es\System.ServiceModel.NetFramingBase.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\fr\System.ServiceModel.NetFramingBase.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\it\System.ServiceModel.NetFramingBase.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\ja\System.ServiceModel.NetFramingBase.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\ko\System.ServiceModel.NetFramingBase.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\pl\System.ServiceModel.NetFramingBase.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\pt-BR\System.ServiceModel.NetFramingBase.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\ru\System.ServiceModel.NetFramingBase.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\tr\System.ServiceModel.NetFramingBase.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\zh-Hans\System.ServiceModel.NetFramingBase.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\zh-Hant\System.ServiceModel.NetFramingBase.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\cs\System.ServiceModel.NetTcp.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\de\System.ServiceModel.NetTcp.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\es\System.ServiceModel.NetTcp.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\fr\System.ServiceModel.NetTcp.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\it\System.ServiceModel.NetTcp.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\ja\System.ServiceModel.NetTcp.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\ko\System.ServiceModel.NetTcp.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\pl\System.ServiceModel.NetTcp.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\pt-BR\System.ServiceModel.NetTcp.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\ru\System.ServiceModel.NetTcp.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\tr\System.ServiceModel.NetTcp.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\zh-Hans\System.ServiceModel.NetTcp.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\zh-Hant\System.ServiceModel.NetTcp.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\cs\System.ServiceModel.Primitives.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\de\System.ServiceModel.Primitives.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\es\System.ServiceModel.Primitives.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\fr\System.ServiceModel.Primitives.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\it\System.ServiceModel.Primitives.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\ja\System.ServiceModel.Primitives.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\ko\System.ServiceModel.Primitives.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\pl\System.ServiceModel.Primitives.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\pt-BR\System.ServiceModel.Primitives.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\ru\System.ServiceModel.Primitives.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\tr\System.ServiceModel.Primitives.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\zh-Hans\System.ServiceModel.Primitives.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\zh-Hant\System.ServiceModel.Primitives.resources.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Data.OleDb.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.PerformanceCounter.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreReportViewer25.reps.UserGroupReport.resources
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreReportViewer25.reps.UserKeyCardReport.resources
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreReportViewer25.reps.VendingMachineWithdrawls_Sub.resources
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreReportViewer25.reps.VendingMachine_Main.resources
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreReportViewer25.csproj.GenerateResource.cache
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreReportViewer25.GeneratedMSBuildEditorConfig.editorconfig
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreReportViewer25.AssemblyInfoInputs.cache
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreReportViewer25.AssemblyInfo.cs
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreReportViewer25.csproj.CoreCompileInputs.cache
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreReportViewer25.MvcApplicationPartsAssemblyInfo.cs
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreReportViewer25.MvcApplicationPartsAssemblyInfo.cache
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreReportViewer25.RazorAssemblyInfo.cache
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreReportViewer25.RazorAssemblyInfo.cs
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\scopedcss\bundle\DxCoreReportViewer25.styles.css
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\scopedcss\projectbundle\DxCoreReportViewer25.bundle.scp.css
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\staticwebassets.build.json
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\staticwebassets.development.json
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\staticwebassets\msbuild.DxCoreReportViewer25.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\staticwebassets\msbuild.DxCoreReportViewer25.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\staticwebassets\msbuild.build.DxCoreReportViewer25.props
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.DxCoreReportViewer25.props
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.DxCoreReportViewer25.props
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreRe.07BCC958.Up2Date
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreReportViewer25.genruntimeconfig.cache
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\ref\DxCoreReportViewer25.dll
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreReportViewer25.reps.KeyCard_Main.resources
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreReportViewer25.reps.KeyCard_Sub.resources
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreReportViewer25.reps.CashierReport.resources
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreReportViewer25.reps.DailyReportSubCancellation.resources
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreReportViewer25.reps.DailyReportSubPaymentType.resources
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreReportViewer25.reps.TaxByCostCenter_Main.resources
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreReportViewer25.reps.TaxByCostCenter_Sub.resources
+C:\Sources\Devexpress Reporting\Code\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\DxCoreReportViewer25\obj\Debug\net8.0\DxCoreReportViewer25.reps.TaxReport_Sub.resources

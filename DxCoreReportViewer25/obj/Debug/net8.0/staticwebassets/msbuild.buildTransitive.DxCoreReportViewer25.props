@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\DxCoreReportViewer25.props" />
+</Project>
